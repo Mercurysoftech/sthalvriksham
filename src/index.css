@@ -167,11 +167,11 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .nav-logo img {
-  height: 80px;
+  height: 100px;
   width: auto;
   object-fit: contain;
   mix-blend-mode: multiply; /* Removes the white background of the image! */
-  transform: scale(1.5); /* Visually scales it up even more without stretching the navbar */
+  transform: scale(1.8); /* Visually scales it up even more without stretching the navbar */
   transform-origin: left center;
 }
 
